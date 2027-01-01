@@ -43,7 +43,7 @@ A web platform for analyzing suspicious APK files: file intake, finding links be
 | Program | Status |
 |:--|:--|
 | Higher education | First year, started in 2026 |
-| Microsoft Python Development (Coursera) | Planned |
+| Microsoft Python Development (Coursera) | In progress |
 
 ## Contact
 
