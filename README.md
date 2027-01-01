@@ -52,6 +52,7 @@ A web platform for analyzing suspicious APK files: file intake, finding links be
 | Build Multimodal Generative AI Applications (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/5YJLWO3OH16S) |
 | Fundamentals of Building AI Agents (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/ZL5XPBGMMB14) |
 | Agentic AI with LangChain and LangGraph (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/BACRP79DKDAR) |
+| Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/X62QTM1BEY98) |
 
 ## Contact
 
