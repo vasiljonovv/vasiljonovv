@@ -50,6 +50,7 @@ A web platform for analyzing suspicious APK files: file intake, finding links be
 | Vector Databases for RAG: An Introduction (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/QSJUVRH18H20) |
 | Advanced RAG with Vector Databases and Retrievers (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/LFTVKJU9A9SM) |
 | Build Multimodal Generative AI Applications (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/5YJLWO3OH16S) |
+| Fundamentals of Building AI Agents (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/ZL5XPBGMMB14) |
 
 ## Contact
 
