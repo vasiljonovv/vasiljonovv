@@ -45,6 +45,7 @@ A web platform for analyzing suspicious APK files: file intake, finding links be
 | Higher education | First year, started in 2026 |
 | Python Programming Fundamentals (Microsoft, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/7187RYT4T8VM) |
 | Microsoft Python Development (Coursera) | In progress, 1 of 6 courses |
+| Vector Databases for RAG: An Introduction (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/QSJUVRH18H20) |
 
 ## Contact
 
