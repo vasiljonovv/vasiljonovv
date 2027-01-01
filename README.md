@@ -43,7 +43,8 @@ A web platform for analyzing suspicious APK files: file intake, finding links be
 | Program | Status |
 |:--|:--|
 | Higher education | First year, started in 2026 |
-| Microsoft Python Development (Coursera) | In progress |
+| Python Programming Fundamentals (Microsoft, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/7187RYT4T8VM) |
+| Microsoft Python Development (Coursera) | In progress, 1 of 6 courses |
 
 ## Contact
 
