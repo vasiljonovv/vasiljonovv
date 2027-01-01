@@ -1,50 +1,50 @@
-![Ulug'bek Erkinovich Vasiljonov, студент 1 курса, изучаю Python](banner.svg)
+![Ulugbek Erkinovich Vasiljonov, first-year student learning Python](banner.svg)
 
-## О себе
+## About me
 
-Студент 1 курса. OSINT-аналитик в команде проекта APK TRACE, платформы для анализа подозрительных Android-приложений. Начинаю изучать Python, дальше планирую освоить анализ данных, автоматизацию и веб-разработку.
+First-year student. OSINT analyst on the team behind APK TRACE, a platform for analyzing suspicious Android apps. I am starting to learn Python and plan to move on to data analysis, automation and web development.
 
-## Навыки
+## Skills
 
-| Направление | Инструменты | Уровень |
+| Area | Tools | Level |
 |:--|:--|:--|
-| OSINT | Поиск по открытым источникам | Применяю в проекте |
-| Основы | Python | Изучаю |
-| Контроль версий | Git, GitHub | В планах |
-| Анализ данных | pandas, Matplotlib | В планах |
-| Автоматизация | BeautifulSoup, работа с API | В планах |
-| Веб-разработка | Flask, SQL | В планах |
+| OSINT | Open-source research | Used in a project |
+| Programming basics | Python | Learning |
+| Version control | Git, GitHub | Planned |
+| Data analysis | pandas, Matplotlib | Planned |
+| Automation | BeautifulSoup, working with APIs | Planned |
+| Web development | Flask, SQL | Planned |
 
-## Проекты
+## Projects
 
 ### [APK TRACE](https://github.com/vasiljonovv/APK-TRACE)
 
-Веб-платформа для анализа подозрительных APK-файлов: приём файлов, поиск связей между ними, проверка результатов и отчёты.
+A web platform for analyzing suspicious APK files: file intake, finding links between files, reviewing results and reporting.
 
-- **Моя роль:** OSINT-аналитик в командном проекте
-- **Технологии проекта:** Python, Django, PostgreSQL, Docker
+- **My role:** OSINT analyst in a team project
+- **Project stack:** Python, Django, PostgreSQL, Docker
 
-### Следующие проекты
+### Next projects
 
-| Проект | Технологии | Статус |
+| Project | Tools | Status |
 |:--|:--|:--|
-| Анализ данных с графиками | pandas, Matplotlib | В планах |
-| Скрипт для автоматизации | Python, API | В планах |
-| Веб-приложение с базой данных | Flask, SQL | В планах |
+| Data analysis with charts | pandas, Matplotlib | Planned |
+| Automation script | Python, API | Planned |
+| Web app with a database | Flask, SQL | Planned |
 
-## Достижения
+## Achievements
 
-| Награда | За что | Дата |
+| Award | For | Date |
 |:--|:--|:--|
-| Почётная грамота | Активное участие и новые идеи на хакатоне «Ta'lim xakatoni» (образовательный хакатон) | Декабрь 2026 |
+| Certificate of Honor | Active participation and new ideas at the Ta'lim xakatoni (Education Hackathon) | December 2026 |
 
-## Образование и курсы
+## Education and courses
 
-| Программа | Статус |
+| Program | Status |
 |:--|:--|
-| Высшее образование | 1 курс, с 2026 года |
-| Microsoft Python Development (Coursera) | В планах |
+| Higher education | First year, started in 2026 |
+| Microsoft Python Development (Coursera) | Planned |
 
-## Контакты
+## Contact
 
 - **LinkedIn:** [linkedin.com/in/vasiljonovv](https://www.linkedin.com/in/vasiljonovv)
