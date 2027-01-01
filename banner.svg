@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Ulug'bek Erkinovich Vasiljonov, студент 1 курса, изучаю Python">
+  <rect width="1200" height="300" fill="#10263b"/>
+  <rect x="0" y="0" width="12" height="300" fill="#ffd43b"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="72" y="150" font-size="60" font-weight="600" fill="#ffffff">Ulug'bek Erkinovich Vasiljonov</text>
+    <text x="74" y="208" font-size="30" fill="#b9cbdc">Студент 1 курса, изучаю Python</text>
+  </g>
+</svg>
