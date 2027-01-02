@@ -45,6 +45,7 @@ A web platform for analyzing suspicious APK files: file intake, finding links be
 | Higher education | First year, started in 2026 |
 | Python Programming Fundamentals (Microsoft, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/7187RYT4T8VM) |
 | Microsoft Python Development (Coursera) | In progress, 1 of 6 courses |
+| IBM RAG and Agentic AI Professional Certificate, 10 courses (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/professional-cert/M4PMGAOSNDA7) |
 | Develop Generative AI Applications: Get Started (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/U4PA088M6122) |
 | Build RAG Applications: Get Started (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/RPTS5NTAZ3PR) |
 | Vector Databases for RAG: An Introduction (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/QSJUVRH18H20) |
