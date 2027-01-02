@@ -45,16 +45,7 @@ A web platform for analyzing suspicious APK files: file intake, finding links be
 | Higher education | First year, started in 2026 |
 | Python Programming Fundamentals (Microsoft, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/7187RYT4T8VM) |
 | Microsoft Python Development (Coursera) | In progress, 1 of 6 courses |
-| IBM RAG and Agentic AI Professional Certificate, 10 courses (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/professional-cert/M4PMGAOSNDA7) |
-| Develop Generative AI Applications: Get Started (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/U4PA088M6122) |
-| Build RAG Applications: Get Started (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/RPTS5NTAZ3PR) |
-| Vector Databases for RAG: An Introduction (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/QSJUVRH18H20) |
-| Advanced RAG with Vector Databases and Retrievers (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/LFTVKJU9A9SM) |
-| Build Multimodal Generative AI Applications (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/5YJLWO3OH16S) |
-| Fundamentals of Building AI Agents (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/ZL5XPBGMMB14) |
-| Agentic AI with LangChain and LangGraph (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/BACRP79DKDAR) |
-| Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/X62QTM1BEY98) |
-| Build AI Agents using MCP (IBM, Coursera) | [Completed, January 2027](https://www.coursera.org/account/accomplishments/verify/U4PJU164OQYR) |
+| <details><summary>IBM RAG and Agentic AI Professional Certificate (IBM, Coursera), 10 courses</summary><ol><li><a href="https://www.coursera.org/account/accomplishments/verify/U4PA088M6122">Develop Generative AI Applications: Get Started</a></li><li><a href="https://www.coursera.org/account/accomplishments/verify/RPTS5NTAZ3PR">Build RAG Applications: Get Started</a></li><li><a href="https://www.coursera.org/account/accomplishments/verify/QSJUVRH18H20">Vector Databases for RAG: An Introduction</a></li><li><a href="https://www.coursera.org/account/accomplishments/verify/LFTVKJU9A9SM">Advanced RAG with Vector Databases and Retrievers</a></li><li><a href="https://www.coursera.org/account/accomplishments/verify/5YJLWO3OH16S">Build Multimodal Generative AI Applications</a></li><li><a href="https://www.coursera.org/account/accomplishments/verify/ZL5XPBGMMB14">Fundamentals of Building AI Agents</a></li><li><a href="https://www.coursera.org/account/accomplishments/verify/BACRP79DKDAR">Agentic AI with LangChain and LangGraph</a></li><li><a href="https://www.coursera.org/account/accomplishments/verify/X62QTM1BEY98">Agentic AI with LangGraph, CrewAI, AutoGen and BeeAI</a></li><li><a href="https://www.coursera.org/account/accomplishments/verify/U4PJU164OQYR">Build AI Agents using MCP</a></li><li><a href="https://www.coursera.org/account/accomplishments/verify/4H2CAADYQ6K1">RAG and Agentic AI Capstone Project</a></li></ol></details> | [Completed, January 2027](https://www.coursera.org/account/accomplishments/professional-cert/M4PMGAOSNDA7) |
 
 ## Contact
 
