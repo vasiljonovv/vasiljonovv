@@ -2,7 +2,7 @@
 
 ## About me
 
-First-year student. OSINT analyst on the team behind APK TRACE, a platform for analyzing suspicious Android apps. I am starting to learn Python and plan to move on to data analysis, automation and web development.
+First-year student. OSINT analyst on the team behind APK TRACE, a platform for analyzing suspicious Android apps. I am learning Python and data analysis, and plan to move on to automation and web development.
 
 ## Skills
 
