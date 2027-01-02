@@ -11,7 +11,7 @@ First-year student. OSINT analyst on the team behind APK TRACE, a platform for a
 | OSINT | Open-source research | Used in a project |
 | Programming basics | Python | Learning |
 | Version control | Git, GitHub | Planned |
-| Data analysis | pandas, Matplotlib | Planned |
+| Data analysis | pandas, Matplotlib | Learning |
 | Automation | BeautifulSoup, working with APIs | Planned |
 | Web development | Flask, SQL | Planned |
 
